@@ -4,9 +4,7 @@
 **Notebook:** `Exoplanet_ML_Pipeline_v12_GPU_Extension.ipynb` (pipeline version 12)
 **Language:** Python 3 (Jupyter notebook, made for Google Colab)
 
-This repository holds the code of my capstone project. The code is one notebook. The notebook makes a synthetic exoplanet population, trains a chain of machine-learning models on it, and uses the chain as one meta-model. The meta-model goes from simulated telescope data to the planet parameters, the population class, the interior, the habitability indices and the atmosphere.
-
-This page tells you what the code does and how to run it. It does not give results.
+This repository holds the code of my capstone project. The code is one notebook. The notebook makes a synthetic exoplanet population, trains a chain of machine-learning models on it, and uses the chain as 1 meta-model. The meta-model goes from simulated telescope data to the planet parameters, the population class, the interior, the habitability indices and the atmosphere spectra retrieval.
 
 ---
 
